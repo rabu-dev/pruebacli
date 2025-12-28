@@ -1,0 +1,14 @@
+{
+  "name": "test-project",
+  "version": "1.0.0",
+  "description": "A new vanilla web project",
+  "main": "script.js",
+  "scripts": {
+    "start": "serve .",
+    "dev": "live-server"
+  },
+  "devDependencies": {
+    "serve": "^14.0.0",
+    "live-server": "^1.2.0"
+  }
+}
